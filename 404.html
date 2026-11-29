@@ -24,11 +24,14 @@
       }
     </style>
   <meta name="theme-color" content="#FF5A1F">
-<link rel="icon" href="/favicon.ico"/><link rel="manifest" href="/manifest.webmanifest">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico"/><script>(function(){var b=null;try{b=JSON.parse(localStorage.getItem('easyauftrag.brand')||'null')}catch(e){}
+var q=new URLSearchParams(location.search).get('firma');var code=((q||(b&&b.code)||'')+'').toUpperCase().replace(/[^A-Z0-9]/g,'');
+var logo=b&&b.logo&&/^https:\/\/[^"<>]+$/.test(b.logo)?b.logo:'';
+var name=logo&&b.name?String(b.name).slice(0,12).replace(/[<>"&]/g,''):'EasyAuftrag';
+var man=code?'https://kuanjgjofgdhpgbylaqk.supabase.co/functions/v1/team?manifest='+code+'&origin='+encodeURIComponent(location.origin+'/'):'/manifest.webmanifest';
+document.write('<link rel="manifest" href="'+man+'"><link rel="apple-touch-icon" href="'+(logo||'/apple-touch-icon.png')+'"><meta name="apple-mobile-web-app-title" content="'+name+'">');})()</script>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="EasyAuftrag">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('/sw.js'))}</script>
 </head>
@@ -38,6 +41,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/_expo/static/js/web/__expo-metro-runtime-b6df207378fad70f7d5676de945fdb11.js" defer></script><script src="/_expo/static/js/web/__common-7a044bc2f3d08390b2897bed185ef7ae.js" defer></script><script src="/_expo/static/js/web/entry-c733f052e07e17614a37d7d7658fc09b.js" defer></script>
+  <script src="/_expo/static/js/web/__expo-metro-runtime-b6df207378fad70f7d5676de945fdb11.js" defer></script><script src="/_expo/static/js/web/__common-5e98eee32224118adad3ca3a068174b8.js" defer></script><script src="/_expo/static/js/web/entry-c733f052e07e17614a37d7d7658fc09b.js" defer></script>
 </body>
 </html>
